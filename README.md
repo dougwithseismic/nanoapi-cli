@@ -8,6 +8,23 @@ Plan an image or video, check the price, then download the originals to a local 
 
 An independent command-line client for [NanoAPI](https://nanoapi.ai/docs). Python 3.10+ and the standard library. **Plans are offline by default. Only `--submit` creates a billable task.**
 
+## Why use NanoAPI?
+
+For a 32-second Kling 4.5 Preview text-to-video shot, NanoAPI saves **$3.18 per 1080p take** at the rates below. You can try two different camera angles for $6.24, slightly less than one take on fal.
+
+| Resolution | fal | NanoAPI | Savings vs. fal |
+| --- | ---: | ---: | ---: |
+| 480p | $1.57 | $1.25 | 20% |
+| 1080p | $6.30 | $3.12 | **51%** |
+
+Each row compares one direct render in USD. On December 20, 2026, [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video) listed $0.049/s at 480p and $0.197/s at 1080p. [NanoAPI](https://nanoapi.ai/docs/kling-4-5-preview#pricing) listed $0.039/s and $0.0975/s respectively. Savings use unrounded prices.
+
+Check today’s NanoAPI estimate without submitting a job. This reads the live price catalog and requires an API key.
+
+```sh
+nanoapi video takes/benchmark --text "A runner rounds the bend" --seconds 32 --resolution 1080p --quote
+```
+
 ## Try it without an account
 
 Install the wheel with [uv](https://docs.astral.sh/uv/). You can also use `pipx install` with the same URL.
