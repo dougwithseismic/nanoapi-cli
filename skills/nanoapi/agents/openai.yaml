@@ -1,0 +1,4 @@
+interface:
+  display_name: "NanoAPI"
+  short_description: "Plan, run and recover NanoAPI image and video tasks"
+  default_prompt: "Use $nanoapi to plan an image or video, check the price, and save the result locally."
